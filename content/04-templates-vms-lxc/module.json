@@ -1,0 +1,6 @@
+{
+  "slug": "templates-vms-lxc",
+  "title": "Plantillas, VMs y LXC",
+  "order": 4,
+  "summary": "Crear pocas piezas bien separadas y convertir el flujo manual en automatizacion con Ansible."
+}

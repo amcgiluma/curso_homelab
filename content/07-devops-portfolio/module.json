@@ -1,0 +1,6 @@
+{
+  "slug": "devops-portfolio",
+  "title": "DevOps y portfolio",
+  "order": 7,
+  "summary": "Usar el homelab para aprender despliegues, repositorios, runners y documentacion publica."
+}

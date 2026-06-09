@@ -1,0 +1,6 @@
+{
+  "slug": "publicacion-controlada",
+  "title": "Publicacion controlada",
+  "order": 10,
+  "summary": "Publicar pocos servicios con dominio, HTTPS, proxy y checklist de seguridad."
+}

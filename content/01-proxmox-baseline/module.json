@@ -1,0 +1,6 @@
+{
+  "slug": "proxmox-baseline",
+  "title": "Baseline Proxmox",
+  "order": 1,
+  "summary": "Dejar Proxmox limpio: repositorios, actualizaciones, usuarios, 2FA, red y salud de discos."
+}

@@ -1,0 +1,6 @@
+{
+  "slug": "roadmap-inventario",
+  "title": "Roadmap e inventario",
+  "order": 0,
+  "summary": "Definir el objetivo del homelab, limites reales del servidor y convenciones antes de crear servicios."
+}

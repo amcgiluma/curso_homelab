@@ -1,0 +1,6 @@
+{
+  "slug": "seguridad-observabilidad",
+  "title": "Seguridad y observabilidad",
+  "order": 6,
+  "summary": "Detectar problemas, actualizar con cabeza y saber si los servicios estan vivos."
+}

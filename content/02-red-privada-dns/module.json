@@ -1,0 +1,6 @@
+{
+  "slug": "red-privada-dns",
+  "title": "Red privada, DNS y HTTPS",
+  "order": 2,
+  "summary": "Entrar por VPN primero, resolver nombres internos y preparar Traefik para HTTPS local."
+}

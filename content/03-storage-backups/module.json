@@ -1,0 +1,6 @@
+{
+  "slug": "storage-backups",
+  "title": "Storage y backups",
+  "order": 3,
+  "summary": "Usar los discos actuales con prudencia y preparar la migracion futura a discos grandes."
+}

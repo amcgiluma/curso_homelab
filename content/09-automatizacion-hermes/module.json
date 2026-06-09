@@ -1,0 +1,6 @@
+{
+  "slug": "automatizacion-hermes",
+  "title": "Automatizacion y Hermes",
+  "order": 9,
+  "summary": "Usar n8n y Hermes para tareas personales con IA externa, sin montar LLM local."
+}

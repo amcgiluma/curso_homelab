@@ -1,0 +1,6 @@
+{
+  "slug": "core-services",
+  "title": "Servicios core",
+  "order": 5,
+  "summary": "Levantar los servicios que sostienen el homelab: Docker, Traefik, Keycloak y Vaultwarden."
+}
